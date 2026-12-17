@@ -1,0 +1,10 @@
+/.course
+/policies/
+/student_trot/results/
+/logs/
+__pycache__/
+*.py[cod]
+*.mjb
+*.log
+.venv/
+.env
